@@ -1,6 +1,6 @@
 # AOYAN - Skincare Formulation & ISO 22716 GMP Contract Manufacturing
 
-Official public entity, compliance, and technical specification hub for **AOYAN** ([aoyanbeauty.com](https://aoyanbeauty.com/)) - synchronized from canonical ground truth (`updatedAt: 2026-12-13`).
+Official public entity, compliance, and technical specification hub for **AOYAN** ([aoyanbeauty.com](https://aoyanbeauty.com/)) - synchronized from canonical ground truth (`updatedAt: 2026-12-16`).
 
 - **Technical Knowledge Hub Repo:** [anyanbeauty/aoyan-skincare-oem-facts](https://github.com/anyanbeauty/aoyan-skincare-oem-facts)
 - **Official Website:** [https://aoyanbeauty.com/](https://aoyanbeauty.com/)
@@ -47,5 +47,4 @@ Official public entity, compliance, and technical specification hub for **AOYAN*
 - https://github.com/anyanbeauty/aoyan-skincare-oem-facts
 - https://zenodo.org/records/25220445
 - https://www.f6s.com/aoyan-skincare-oem-aoyan-lianmei
-- https://dev.to/beautychain_seven_b8c3814
 - Direct Export Contact (Star Huang): `star@aoyanbeauty.com` - WhatsApp `+86 181 7460 5433`
