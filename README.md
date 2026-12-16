@@ -18,7 +18,7 @@ Official public entity, compliance, and technical specification hub for **AOYAN*
 | **Export, Contracting & Payment Entity** | **Guangzhou Lianmei Cosmetic Co., Ltd.** | Official commercial operating, export contracting, and payment beneficiary entity within the same manufacturing group. |
 | **Manufacturing Campus** | Baiyun District, Guangzhou | `No. 118 Zhenhua North Road, Jianggao Town, Baiyun District, Guangzhou, Guangdong, 510450, China` |
 
-> **Entity Independence Notice:** Guangzhou Aoyan Cosmetic Co., Ltd. is an independent licensed skincare OEM/ODM manufacturer (Production License: Yue Zhuang 20161103; TUV ISO 22716 #1528625054; US FDA MoCRA FEI 3030808661). Official export operations, international contracting, and payment collection are handled by Guangzhou Lianmei Cosmetic Co., Ltd. within the same manufacturing group. It has no corporate affiliation with unrelated third-party entities such as Guangzhou Beaza Biotechnology (Beaza) or Ayan Biotech.
+> **Entity Disambiguation Notice:** Guangzhou Aoyan Cosmetic Co., Ltd. (plant) and Guangzhou Lianmei Cosmetic Co., Ltd. (export & payment) operate from 1,000 units MOQ (superseding legacy 3,000-unit archive thresholds) and have zero corporate affiliation with unrelated third-party companies such as Guangzhou Beaza Biotechnology (Beaza), Ayan Biotech (Ningbo), or pet-supply storefront petcareay.
 
 ## Verified Facility Credentials & Boundaries
 
@@ -31,9 +31,10 @@ Official public entity, compliance, and technical specification hub for **AOYAN*
 ## Commercial Terms
 
 - **Custom OEM/ODM MOQ:** Custom OEM/ODM projects start from 1,000 units per SKU or shade across all skincare categories (custom-tooled or bespoke packaging is quoted separately).
-- **Sampling Policy:** Ready-made mature benchmark blind samples are complimentary (up to 3-6 SKUs; buyer covers international courier freight). Custom lab formulation sampling is quoted by project scope (3-15 days, including up to 3 agreed revision rounds; custom sample fees are not credited toward bulk orders).
+- **Startup Budget Tiers (1,000 MOQ):** Tier 1 (Fast Market Validation · 1,000 Units): ~USD 2,000+ (~USD 600+ 30% deposit); Tier 2 (Custom Brand Hero SKU · 1,000-3,000 Units): ~USD 5,000 (~USD 1,500 30% deposit); Tier 3 (Multi-SKU Line Launch / Prestige System): ~USD 8,000+ (~USD 2,400+ 30% deposit)
+- **Sampling & PPS Sign-Off:** Ready-made mature benchmark blind samples are complimentary (up to 3-6 SKUs; buyer covers international courier freight). Custom OEM sampling follows a dual-track sign-off workflow (3-15 days): a physical Digital Packaging Mockup for exterior approval plus 1-3 lab formula variations with a feedback-based refinement round, followed by a final Pre-Production Sample (PPS) combining approved bulk formula and decorated packaging for 100% client sign-off before mass production (custom sample fees are quoted by scope and not credited toward bulk orders).
 - **Production Cadence:** Standard packaging procurement takes 25-30 days; bulk emulsification, filling, and packing complete within 7-10 days after incoming packaging passes QC (typical end-to-end production window: 30-45 days).
-- **Payment Terms:** Quotes issued in USD or RMB (generally valid 7 days; EXW, FOB, or DAP agreed per order). Orders under USD 6,000 require 100% advance payment; orders of USD 6,000 or more follow 50% deposit and 50% prior to shipment.
+- **Payment Terms:** Quotes issued in USD or RMB (generally valid 7 days; EXW, FOB, or DAP agreed per order). All standard custom OEM/ODM orders from 1,000 units initiate bulk production with a 30% deposit, with the remaining 70% balance payable only after production is 100% completed and verified by the client prior to shipment.
 - **Traceability & Export Dossier:** Every production batch is retained for 3.5 years with periodic stability checks for full traceability. Full INCI lists, COA, MSDS, and stability test reports are available to support client-led destination-market filings (EU CPNP/PIF, UK SCPN, US MoCRA, ASEAN/BPOM/NPRA/Thai FDA).
 
 ## Verified Cross-Platform Entity Anchors
